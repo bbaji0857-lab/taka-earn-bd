@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path android:pathData="M20,4 L76,4 A16,16 0 0,1 92,20 L92,76 A16,16 0 0,1 76,92 L20,92 A16,16 0 0,1 4,76 L4,20 A16,16 0 0,1 20,4 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="92"
+                android:endY="92"
+                android:startX="4"
+                android:startY="4"
+                android:type="linear">
+                <item android:color="#FFFF8F00" android:offset="0.0" />
+                <item android:color="#FFE65100" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Primary person -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M39,26 A11,11 0 1,0 39,48 A11,11 0 1,0 39,26 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M20,72 C20,58 29,52 39,52 C49,52 58,58 58,72 L20,72 Z" />
+    <!-- Invited friend -->
+    <path
+        android:fillColor="#FFFFE0B2"
+        android:pathData="M65,31 A8.5,8.5 0 1,0 65,48 A8.5,8.5 0 1,0 65,31 Z" />
+    <path
+        android:fillColor="#FFFFE0B2"
+        android:pathData="M53,70 C53,60 58,54 66,54 C73,54 78,59 78,70 L53,70 Z" />
+    <!-- Coin / Bonus badge -->
+    <path
+        android:fillColor="#FF00C853"
+        android:pathData="M71,16 A11,11 0 1,0 71,38 A11,11 0 1,0 71,16 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M69.5,21 L72.5,21 L72.5,25.5 L77,25.5 L77,28.5 L72.5,28.5 L72.5,33 L69.5,33 L69.5,28.5 L65,28.5 L65,25.5 L69.5,25.5 Z" />
+</vector>

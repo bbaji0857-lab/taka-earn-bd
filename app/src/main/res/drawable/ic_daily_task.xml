@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path android:pathData="M20,4 L76,4 A16,16 0 0,1 92,20 L92,76 A16,16 0 0,1 76,92 L20,92 A16,16 0 0,1 4,76 L4,20 A16,16 0 0,1 20,4 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="92"
+                android:endY="92"
+                android:startX="4"
+                android:startY="4"
+                android:type="linear">
+                <item android:color="#FF00A859" android:offset="0.0" />
+                <item android:color="#FF007A43" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Clipboard card -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M27,20 L69,20 A6,6 0 0,1 75,26 L75,74 A6,6 0 0,1 69,80 L27,80 A6,6 0 0,1 21,74 L21,26 A6,6 0 0,1 27,20 Z" />
+    <!-- Top clip -->
+    <path
+        android:fillColor="#FFFF6D00"
+        android:pathData="M37,14 L59,14 A4,4 0 0,1 63,18 L63,24 A4,4 0 0,1 59,28 L37,28 A4,4 0 0,1 33,24 L33,18 A4,4 0 0,1 37,14 Z" />
+    <!-- Checkmark 1 -->
+    <path
+        android:fillColor="#FF00A859"
+        android:pathData="M30,42 L34,46 L42,37 L44.5,39.5 L34,51 L27.5,44.5 Z" />
+    <path
+        android:fillColor="#FFD1E9DC"
+        android:pathData="M48,40 L66,40 A2,2 0 0,1 66,44 L48,44 A2,2 0 0,1 48,40 Z" />
+    <!-- Checkmark 2 -->
+    <path
+        android:fillColor="#FFFF6D00"
+        android:pathData="M30,60 L34,64 L42,55 L44.5,57.5 L34,69 L27.5,62.5 Z" />
+    <path
+        android:fillColor="#FFFFE0C2"
+        android:pathData="M48,58 L66,58 A2,2 0 0,1 66,62 L48,62 A2,2 0 0,1 48,58 Z" />
+    <!-- Golden coin badge -->
+    <path
+        android:fillColor="#FFFFB300"
+        android:pathData="M72,62 A12,12 0 1,0 72,86 A12,12 0 1,0 72,62 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M70.5,68 L73.5,68 L73.5,72.5 L78,72.5 L78,75.5 L73.5,75.5 L73.5,80 L70.5,80 L70.5,75.5 L66,75.5 L66,72.5 L70.5,72.5 Z" />
+</vector>

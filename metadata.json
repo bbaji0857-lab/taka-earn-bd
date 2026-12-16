@@ -1,0 +1,6 @@
+{
+  "name": "Taka Earn BD",
+  "description": "Taka Earn BD - Native Android reward earning app with Spin Wheel, Watch Rewarded Ads, Daily Check-in, Tasks, Refer & Earn, and Mobile Recharge / bKash / Nagad / Rocket Withdrawals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

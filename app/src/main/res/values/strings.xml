@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Taka Earn BD</string>
+    <string name="app_tagline">আয় করুন প্রতিদিন • Earn Daily</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_spin">Spin</string>
+    <string name="nav_notice">Notice</string>
+    <string name="nav_profile">Profile</string>
+    <string name="total_balance_label">Total Balance (মোট টাকা)</string>
+    <string name="total_coins_label">Total Coins (মোট কয়েন)</string>
+    <string name="conversion_rate_label">1000 Coins = ৳10 Taka</string>
+    <string name="watch_ad_title">Watch Ad &amp; Earn</string>
+    <string name="watch_ad_sub">বিজ্ঞাপন দেখুন • +10 Coins</string>
+    <string name="spin_wheel_title">Spin Wheel</string>
+    <string name="spin_wheel_sub">চাকা ঘুরান • Win up to 100</string>
+    <string name="daily_checkin_title">Daily Check-in</string>
+    <string name="daily_checkin_sub">দৈনিক বোনাস • +20 Coins</string>
+    <string name="daily_task_title">Daily Task</string>
+    <string name="daily_task_sub">টাস্ক পূরণ • +50 Coins</string>
+    <string name="refer_earn_title">Refer &amp; Earn</string>
+    <string name="refer_earn_sub">রেফার বোনাস • +100 Coins</string>
+    <string name="withdraw_title">Withdraw</string>
+    <string name="withdraw_sub">টাকা তুলুন • Min ৳100</string>
+</resources>
